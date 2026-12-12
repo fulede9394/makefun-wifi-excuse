@@ -1,3 +1,4 @@
+// The little amber light blinks its apology in Morse nobody asked for.
 // Publishes the router's one-line excuse for the dropped connection.
 import fs from "node:fs";
 import path from "node:path";
